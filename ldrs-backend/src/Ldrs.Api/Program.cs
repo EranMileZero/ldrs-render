@@ -71,13 +71,40 @@ builder.Services.AddSignalR();
 
 // Database
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
-// Add SSL mode for production (Render PostgreSQL requires SSL)
-if (!builder.Environment.IsDevelopment() && connectionString != null && !connectionString.Contains("SSL Mode"))
+if (connectionString != null)
 {
-    connectionString += ";SSL Mode=Require;Trust Server Certificate=true";
+    // Convert PostgreSQL URI format to Npgsql standard format
+    connectionString = ConvertPostgresConnectionString(connectionString);
+
+    // Add SSL mode for production (Render PostgreSQL requires SSL)
+    if (!builder.Environment.IsDevelopment() && !connectionString.Contains("SSL Mode"))
+    {
+        connectionString += ";SSL Mode=Require;Trust Server Certificate=true";
+    }
 }
 builder.Services.AddDbContext<LdrsDbContext>(options =>
     options.UseNpgsql(connectionString));
+
+static string ConvertPostgresConnectionString(string connectionString)
+{
+    // If already in standard format, return as-is
+    if (!connectionString.StartsWith("postgresql://") && !connectionString.StartsWith("postgres://"))
+    {
+        return connectionString;
+    }
+
+    // Parse PostgreSQL URI format: postgresql://user:password@host:port/database
+    var uri = new Uri(connectionString);
+
+    var host = uri.Host;
+    var port = uri.Port > 0 ? uri.Port : 5432;
+    var database = uri.AbsolutePath.TrimStart('/');
+    var userInfo = uri.UserInfo.Split(':');
+    var username = userInfo[0];
+    var password = userInfo.Length > 1 ? userInfo[1] : "";
+
+    return $"Host={host};Port={port};Database={database};Username={username};Password={password}";
+}
 
 // Authentication
 var jwtKey = builder.Configuration["Jwt:Key"] ?? "super_secret_key_12345_must_be_long_enough";
