@@ -1,0 +1,35 @@
+services:
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: LdrsDb
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  ldrs-api:
+    build:
+      context: .
+      dockerfile: src/Ldrs.Api/Dockerfile
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=postgres;Database=LdrsDb;Username=postgres;Password=password
+      - Jwt__Key=this_is_a_very_secret_key_for_development_only_12345
+      - Jwt__Issuer=LDRS
+      - Jwt__Audience=LDRS_Users
+
+volumes:
+  postgres_data:

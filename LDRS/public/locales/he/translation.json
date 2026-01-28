@@ -1,0 +1,186 @@
+{
+  "brand": "LDRS",
+  "nav": {
+    "influencer": "משפיען",
+    "consumer": "צרכן",
+    "admin": "מנהל"
+  },
+  "sidebar": {
+    "dashboard": "לוח בקרה",
+    "campaigns": "קמפיינים",
+    "chat": "צ'אט",
+    "menu": "תפריט",
+    "marketplace": "זירת מסחר"
+  },
+  "common": {
+    "create": "צור",
+    "view_details": "צפה בפרטים",
+    "edit": "ערוך",
+    "save": "שמור",
+    "delete": "מחק",
+    "remove": "הסר",
+    "link": "קשר",
+    "unlink": "בטל קישור",
+    "link_to_campaign": "קשר לקמפיין",
+    "manage_coupons": "נהל קופונים",
+    "create_and_link": "צור וקשר",
+    "add_coupon": "הוסף קופון",
+    "actions": "פעולות",
+    "search": "חיפוש",
+    "type_message": "הקלד את ההודעה שלך...",
+    "profile": "פרופיל",
+    "orders": "ההזמנות שלי",
+    "my_account": "החשבון שלי"
+  },
+  "dashboard": {
+    "title": "לוח בקרה",
+    "subtitle": "סקירה כללית של ביצועי הקמפיין והרווחים שלך.",
+    "stats": {
+      "total_revenue": "סך ההכנסות",
+      "total_reach": "חשיפה כוללת",
+      "conversions": "המרות",
+      "active_campaigns": "קמפיינים פעילים",
+      "from_last_month": "מהחודש שעבר",
+      "since_last_hour": "בשעה האחרונה"
+    },
+    "charts": {
+      "revenue_overview": "סקירת הכנסות",
+      "revenue_desc": "הכנסה יומית מכל הקמפיינים הפעילים.",
+      "top_campaigns": "קמפיינים מובילים",
+      "top_desc": "הקמפיינים עם הביצועים הטובים ביותר לפי הכנסה."
+    }
+  },
+  "campaigns": {
+    "title": "קמפיינים",
+    "create_btn": "צור קמפיין",
+    "create_desc": "מלא את הפרטים לקמפיין החדש שלך.",
+    "budget": "תקציב",
+    "form": {
+        "description": "תיאור",
+        "code": "קוד קופון",
+        "discount": "הנחה",
+        "price": "מחיר",
+        "expiry": "תאריך תפוגה",
+        "category": "קטגוריה"
+    },
+    "table": {
+      "name": "שם",
+      "status": "סטטוס",
+      "reach": "חשיפה",
+      "conversions": "המרות",
+      "revenue": "הכנסה"
+    },
+    "end_campaign": "סיים קמפיין",
+    "select_campaign": "בחר קמפיין",
+    "add_coupon_to_campaign": "הוסף קופון לקמפיין",
+    "create_coupon_desc": "צור קופון חדש לקמפיין זה.",
+    "manage_coupons_desc": "נהל את הקופונים שלך.",
+    "link_coupon_desc": "בחר קופון קיים להוספה לקמפיין.",
+    "create_coupon_title": "צור קופון"
+  },
+  "marketplace": {
+    "title": "זירת מסחר",
+    "search_placeholder": "חפש קופונים...",
+    "category": "קטגוריה",
+    "all_categories": "כל הקטגוריות",
+    "fashion": "אופנה",
+    "featured": "מומלצים",
+    "beauty_spas": "יופי וספא",
+    "things_to_do": "אטרקציות",
+    "gifts": "מתנות",
+    "food_drink": "אוכל ושתייה",
+    "local": "מקומי",
+    "travel": "טיולים",
+    "goods": "מוצרים",
+    "coupons": "קופונים",
+    "food": "אוכל",
+    "health": "בריאות",
+    "contact_influencer": "צ'אט עם המשפיען",
+    "chat_title": "צ'אט עם {{brand}}"
+  },
+  "admin": {
+    "title": "סקירת מנהל",
+    "stats": {
+      "total_users": "סך המשתמשים",
+      "system_activity": "פעילות מערכת",
+      "active_coupons": "קופונים פעילים",
+      "pending_approvals": "ממתינים לאישור",
+      "new_today": "חדשים היום",
+      "uptime": "זמן פעילות השבוע",
+      "since_last_hour": "בשעה האחרונה",
+      "requires_attention": "דורש תשומת לב"
+    },
+    "logs": {
+      "title": "יומני מערכת אחרונים",
+      "user_login": "התחברות משתמש",
+      "new_coupon": "נוצר קופון חדש",
+      "influencer_app": "בקשת משפיען"
+    },
+    "top_influencers": "משפיענים מובילים",
+    "sidebar": {
+      "title": "מנהל",
+      "overview": "סקירה",
+      "users": "ניהול משתמשים",
+      "settings": "הגדרות"
+    }
+  },
+  "home": {
+    "welcome": "ברוכים הבאים ל-LDRS",
+    "subtitle": "הפלטפורמה האולטימטיבית למשפיענים לניהול קמפיינים ולצרכנים לגילוי המבצעים הטובים ביותר.",
+    "influencer_btn": "משפיען",
+    "influencer_desc": "ניהול קמפיינים",
+    "consumer_btn": "צרכן",
+    "consumer_desc": "דפדוף במבצעים",
+    "admin_btn": "מנהל",
+    "admin_desc": "ניהול מערכת"
+  },
+  "chat": {
+    "search_placeholder": "חפש הודעות...",
+    "select_chat": "בחר צ'אט כדי להתחיל בהודעות"
+  },
+  "auth": {
+    "login_title": "התחברות",
+    "login_desc": "הזן את האימייל שלך למטה כדי להתחבר לחשבונך",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "logging_in": "מתחבר...",
+    "login_btn": "היכנס",
+    "no_account": "אין לך חשבון?",
+    "register_link": "הרשמה",
+    "join_us": "הצטרף ל-LDRS",
+    "select_account_type": "בחר את סוג החשבון שברצונך ליצור",
+    "influencer_title": "משפיען",
+    "influencer_subtitle": "ליוצרי תוכן",
+    "influencer_feat_1": "התחבר עם מותגים מובילים",
+    "influencer_feat_2": "הרווח מהקהל שלך",
+    "influencer_feat_3": "עקוב אחר ביצועי קמפיין",
+    "join_as_influencer": "הצטרף כמשפיען",
+    "consumer_title": "צרכן",
+    "consumer_subtitle": "למחפשי מבצעים",
+    "consumer_feat_1": "גלה דילים בלעדיים",
+    "consumer_feat_2": "צ'אט עם משפיענים",
+    "consumer_feat_3": "חסוך כסף על מותגים אהובים",
+    "join_as_consumer": "הצטרף כצרכן",
+    "already_have_account": "כבר יש לך חשבון?",
+    "influencer_reg_title": "הרשמת משפיען",
+    "influencer_reg_desc": "צור את חשבון המשפיען שלך כדי להתחיל בשיתופי פעולה.",
+    "name": "שם מלא",
+    "instagram": "שם משתמש באינסטגרם",
+    "tiktok": "שם משתמש בטיקטוק",
+    "niche": "נישה עיקרית",
+    "select_niche": "בחר נישה",
+    "registering": "נרשם...",
+    "register_btn": "צור חשבון",
+    "consumer_reg_title": "הרשמת צרכן",
+    "consumer_reg_desc": "צור את החשבון שלך כדי להתחיל לקנות.",
+    "logout": "התנתק"
+  },
+  "niche": {
+    "fashion": "אופנה",
+    "beauty": "יופי",
+    "tech": "טכנולוגיה",
+    "food": "אוכל ושתייה",
+    "travel": "טיולים",
+    "lifestyle": "לייף סטייל"
+  }
+}

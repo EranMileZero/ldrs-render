@@ -1,0 +1,59 @@
+# render.yaml - Infrastructure as Code for Render deployment
+# Render will auto-detect this file and create all services
+
+services:
+  # Backend API Service
+  - type: web
+    name: ldrs-api
+    runtime: docker
+    dockerfilePath: ./ldrs-backend/src/Ldrs.Api/Dockerfile
+    dockerContext: ./ldrs-backend
+    region: frankfurt
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ASPNETCORE_URLS
+        value: http://+:8080
+      - key: ConnectionStrings__DefaultConnection
+        fromDatabase:
+          name: ldrs-db
+          property: connectionString
+      - key: Jwt__Key
+        generateValue: true
+      - key: Jwt__Issuer
+        value: LDRS
+      - key: Jwt__Audience
+        value: LDRS_Users
+
+  # Frontend Static Site
+  - type: web
+    name: ldrs-frontend
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    rootDir: ./LDRS
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: ldrs-api
+          property: host
+          prefix: https://
+          suffix: /api
+
+databases:
+  - name: ldrs-db
+    databaseName: ldrs
+    user: ldrs_user
+    plan: free
+    region: frankfurt

@@ -1,0 +1,186 @@
+{
+  "brand": "LDRS",
+  "nav": {
+    "influencer": "Influencer",
+    "consumer": "Consumer",
+    "admin": "Admin"
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "campaigns": "Campaigns",
+    "chat": "Chat",
+    "menu": "Menu",
+    "marketplace": "Marketplace"
+  },
+  "common": {
+    "create": "Create",
+    "view_details": "View details",
+    "edit": "Edit",
+    "save": "Save",
+    "delete": "Delete",
+    "remove": "Remove",
+    "link": "Link",
+    "unlink": "Unlink",
+    "link_to_campaign": "Link to Campaign",
+    "manage_coupons": "Manage Coupons",
+    "create_and_link": "Create & Link",
+    "add_coupon": "Add Coupon",
+    "actions": "Actions",
+    "search": "Search",
+    "type_message": "Type your message...",
+    "my_account": "My Account",
+    "profile": "Profile",
+    "orders": "My Orders"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your campaign performance and earnings.",
+    "stats": {
+      "total_revenue": "Total Revenue",
+      "total_reach": "Total Reach",
+      "conversions": "Conversions",
+      "active_campaigns": "Active Campaigns",
+      "from_last_month": "from last month",
+      "since_last_hour": "since last hour"
+    },
+    "charts": {
+      "revenue_overview": "Revenue Overview",
+      "revenue_desc": "Daily revenue from all active campaigns.",
+      "top_campaigns": "Top Campaigns",
+      "top_desc": "Best performing campaigns by revenue."
+    }
+  },
+  "campaigns": {
+    "title": "Campaigns",
+    "create_btn": "Create Campaign",
+    "create_desc": "Fill in the details for your new campaign.",
+    "budget": "Budget",
+    "form": {
+        "description": "Description",
+        "code": "Code",
+        "discount": "Discount",
+        "price": "Price",
+        "expiry": "Expiry Date",
+        "category": "Category"
+    },
+    "table": {
+      "name": "Name",
+      "status": "Status",
+      "reach": "Reach",
+      "conversions": "Conversions",
+      "revenue": "Revenue"
+    },
+    "end_campaign": "End campaign",
+    "select_campaign": "Select Campaign",
+    "add_coupon_to_campaign": "Add Coupon to Campaign",
+    "create_coupon_desc": "Create a new coupon for this campaign.",
+    "manage_coupons_desc": "Manage your coupons.",
+    "link_coupon_desc": "Select an existing coupon to add to this campaign.",
+    "create_coupon_title": "Create Coupon"
+  },
+  "marketplace": {
+    "title": "Marketplace",
+    "search_placeholder": "Search coupons...",
+    "category": "Category",
+    "all_categories": "All Categories",
+    "fashion": "Fashion",
+    "food": "Food",
+    "health": "Health",
+    "contact_influencer": "Chat with Influencer",
+    "chat_title": "Chat with {{brand}}",
+    "featured": "Featured",
+    "beauty_spas": "Beauty & Spas",
+    "things_to_do": "Things To Do",
+    "gifts": "Gifts",
+    "food_drink": "Food & Drink",
+    "local": "Local",
+    "travel": "Travel",
+    "goods": "Goods",
+    "coupons": "Coupons"
+  },
+  "admin": {
+    "title": "Admin Overview",
+    "stats": {
+      "total_users": "Total Users",
+      "system_activity": "System Activity",
+      "active_coupons": "Active Coupons",
+      "pending_approvals": "Pending Approvals",
+      "new_today": "new today",
+      "uptime": "Uptime this week",
+      "since_last_hour": "since last hour",
+      "requires_attention": "Requires attention"
+    },
+    "logs": {
+      "title": "Recent System Logs",
+      "user_login": "User Login",
+      "new_coupon": "New Coupon Created",
+      "influencer_app": "Influencer Application"
+    },
+    "top_influencers": "Top Influencers",
+    "sidebar": {
+      "title": "Admin",
+      "overview": "Overview",
+      "users": "User Management",
+      "settings": "Settings"
+    }
+  },
+  "home": {
+    "welcome": "Welcome to LDRS",
+    "subtitle": "The ultimate platform for influencers to manage campaigns and for consumers to discover the best deals.",
+    "influencer_btn": "Influencer",
+    "influencer_desc": "Manage Campaigns",
+    "consumer_btn": "Consumer",
+    "consumer_desc": "Browse Deals",
+    "admin_btn": "Admin",
+    "admin_desc": "Back Office"
+  },
+  "chat": {
+    "search_placeholder": "Search messages...",
+    "select_chat": "Select a chat to start messaging"
+  },
+  "auth": {
+    "login_title": "Login",
+    "login_desc": "Enter your email below to login to your account",
+    "email": "Email",
+    "password": "Password",
+    "logging_in": "Logging in...",
+    "login_btn": "Sign In",
+    "no_account": "Don't have an account?",
+    "register_link": "Sign up",
+    "join_us": "Join LDRS",
+    "select_account_type": "Select the type of account you want to create",
+    "influencer_title": "Influencer",
+    "influencer_subtitle": "For content creators",
+    "influencer_feat_1": "Connect with top brands",
+    "influencer_feat_2": "Monetize your audience",
+    "influencer_feat_3": "Track campaign performance",
+    "join_as_influencer": "Join as Influencer",
+    "consumer_title": "Consumer",
+    "consumer_subtitle": "For deal hunters",
+    "consumer_feat_1": "Discover exclusive deals",
+    "consumer_feat_2": "Chat with influencers",
+    "consumer_feat_3": "Save money on favorite brands",
+    "join_as_consumer": "Join as Consumer",
+    "already_have_account": "Already have an account?",
+    "influencer_reg_title": "Influencer Registration",
+    "influencer_reg_desc": "Create your influencer account to start collaborating.",
+    "name": "Full Name",
+    "instagram": "Instagram Handle",
+    "tiktok": "TikTok Handle",
+    "niche": "Primary Niche",
+    "select_niche": "Select a niche",
+    "registering": "Registering...",
+    "register_btn": "Create Account",
+    "consumer_reg_title": "Consumer Registration",
+    "consumer_reg_desc": "Create your account to start shopping.",
+    "logout": "Log out"
+  },
+  "niche": {
+    "fashion": "Fashion",
+    "beauty": "Beauty",
+    "tech": "Technology",
+    "food": "Food & Drink",
+    "travel": "Travel",
+    "lifestyle": "Lifestyle"
+  }
+}

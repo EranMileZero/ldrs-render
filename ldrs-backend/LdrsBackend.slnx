@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Ldrs.Api/Ldrs.Api.csproj" />
+    <Project Path="src/Ldrs.Core/Ldrs.Core.csproj" />
+    <Project Path="src/Ldrs.Infrastructure/Ldrs.Infrastructure.csproj" />
+  </Folder>
+</Solution>
